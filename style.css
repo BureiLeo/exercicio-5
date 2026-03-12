@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #96ad85;
+}
+
+/* CABECALHO FIXO */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #b06400;
+  color: rgb(0, 250, 25);
+  padding: 16px 20px;
+  border-bottom: 3px solid #4e2902;
+  z-index: 100;
+  font-size: 1.2rem;
+}
+
+/* WRAPPER */
+.wrapper {
+  position: relative;
+  margin-top: 60px;
+  min-height: 100vh;
+}
+
+/* MENU LATERAL ABSOLUTO */
+aside {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 180px;
+  background: #b69d57;
+  border: 2px solid #ffaa00;
+  padding: 16px;
+  z-index: 50;
+}
+
+aside ul {
+  margin-top: 10px;
+  padding-left: 16px;
+}
+
+aside a {
+  color: #333;
+  text-decoration: none;
+  line-height: 2;
+}
+
+/* CONTEUDO PRINCIPAL */
+main {
+  position: relative;
+  margin-left: 200px;
+  padding: 24px;
+  background: white;
+  border: 2px solid #ccc;
+  min-height: calc(100vh - 60px);
+  z-index: 10;
+}
+
+main h2 {
+  margin-bottom: 12px;
+  color: #3366cc;
+}
+
+main p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.foto-fixa {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  width: 700px;
+  border: 10px solid #3366cc;
+  z-index: 200;
+}
